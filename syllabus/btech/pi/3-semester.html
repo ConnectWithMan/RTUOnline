@@ -68,13 +68,56 @@
 @media (max-width:768px){.unit-item{padding:12px 13px}.unit-topic{font-size:.92rem}.unit-body,.unit-points{font-size:.89rem}}
 /* UNIT-FORMAT-CSS-END */
 /* ENRICHED-SYLLABUS-CSS-END */
+
+/* REFINED-UI-CSS-START */
+:root{--ui-primary:#2563eb;--ui-primary-hover:#1d4ed8;--ui-primary-soft:#eff6ff;--ui-ring:rgba(37,99,235,.15);--ui-ink:#0f172a;--ui-muted:#475569;--ui-border:#e2e8f0;--ui-border-strong:#cbd5e1}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif !important;color:var(--ui-ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--ui-primary);outline-offset:2px}
+header{background:rgba(255,255,255,.94) !important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:.85rem 0 !important;border-bottom:1px solid var(--ui-border) !important;box-shadow:0 1px 2px rgba(15,23,42,.03)}
+.logo{display:inline-block;font-size:1.6rem !important;font-weight:800;color:var(--ui-ink) !important;letter-spacing:-.02em !important}
+.logo span{color:var(--ui-primary)}
+nav ul{gap:6px !important;align-items:center}
+nav ul li a{display:inline-block;padding:7px 12px;border-radius:8px;color:var(--ui-muted) !important;font-weight:600 !important;font-size:.93rem;transition:background .18s,color .18s}
+nav ul li a:hover{background:var(--ui-primary-soft);color:var(--ui-primary) !important}
+nav ul li a.nav-active{background:var(--ui-primary-soft);color:var(--ui-primary-hover) !important}
+.hamburger{background:transparent !important;border:1px solid var(--ui-border) !important;padding:8px 9px !important;border-radius:8px;cursor:pointer}
+.hamburger span{width:22px !important;height:2.5px !important;background-color:var(--ui-ink) !important}
+.breadcrumb-bar,nav.breadcrumb-bar{background:#f8fafc !important;border-bottom:1px solid var(--ui-border) !important;padding:.65rem 0 !important;font-size:.88rem}
+.breadcrumb-list a{color:var(--ui-primary) !important;font-weight:600 !important}
+.breadcrumb-list a:hover{text-decoration:underline}
+.breadcrumb-current{color:var(--ui-ink) !important;font-weight:600 !important}
+.hero{background:radial-gradient(800px 280px at 50% -60px,rgba(37,99,235,.08) 0%,rgba(37,99,235,0) 70%),linear-gradient(180deg,#f8fbff 0%,#ffffff 100%) !important;border-bottom:1px solid var(--ui-border) !important;padding:2.5rem 20px 2rem !important}
+.hero h1{color:var(--ui-ink) !important;font-weight:800;letter-spacing:-.025em;line-height:1.22}
+.hero p{color:var(--ui-muted) !important}
+.card,.paper-row,.syllabus-row,.stat-card,.calculator-box,.info-card,.syllabus-card,.subject-card{border-radius:11px !important;border-color:var(--ui-border) !important;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+.card:hover,.paper-row:hover,.syllabus-row:hover{background-color:#f8fbff !important;border-color:#93c5fd !important;box-shadow:0 8px 20px -6px rgba(37,99,235,.12);transform:translateY(-2px)}
+.card h3,.paper-row h3,.syllabus-row h3{color:var(--ui-primary-hover) !important;font-weight:700}
+.paper-download,.syllabus-download{color:var(--ui-primary) !important;font-weight:700 !important}
+.filter-input,.input-group select,.subject-name,.credit-input,.grade-select,.sgpa-input{border-radius:8px !important;border-color:var(--ui-border-strong) !important;transition:border-color .15s,box-shadow .15s}
+.filter-input:focus,.input-group select:focus,.subject-name:focus,.credit-input:focus,.grade-select:focus,.sgpa-input:focus{border-color:var(--ui-primary) !important;box-shadow:0 0 0 3px var(--ui-ring)}
+.btn-download,.generate-btn,.calculate-btn,.btn-primary{background-color:var(--ui-primary) !important;border-radius:8px !important;box-shadow:0 2px 6px rgba(37,99,235,.22) !important;transition:all .18s !important}
+.btn-download:hover,.generate-btn:hover,.calculate-btn:hover,.btn-primary:hover{background-color:var(--ui-primary-hover) !important;transform:translateY(-1px)}
+.btn-secondary{border-radius:8px !important;color:var(--ui-primary) !important;border-color:#bfdbfe !important;background:#fff !important}
+.btn-secondary:hover{background:var(--ui-primary-soft) !important;border-color:var(--ui-primary) !important}
+.pdf-wrapper iframe{border-radius:12px !important;border:1px solid var(--ui-border-strong) !important;box-shadow:0 10px 28px -6px rgba(15,23,42,.10) !important}
+.info-header h2,.courses h2,.section-title{color:var(--ui-ink) !important;font-weight:800;letter-spacing:-.015em}
+.courses h2{border-bottom-color:var(--ui-primary) !important}
+.info-badge,.session-badge{background:var(--ui-primary-soft) !important;color:var(--ui-primary-hover) !important;border-color:#bfdbfe !important}
+.related-pill{border-radius:8px !important;color:var(--ui-primary-hover) !important;border-color:var(--ui-border-strong) !important}
+.related-pill:hover{background:var(--ui-primary-soft) !important;border-color:var(--ui-primary) !important}
+footer{background:#f8fafc !important;border-top:1px solid var(--ui-border) !important;color:var(--ui-muted) !important;padding:2.25rem 0 !important;margin-top:2.5rem !important}
+footer a{color:var(--ui-primary) !important;font-weight:600}
+footer a:hover{text-decoration:underline}
+@media (max-width:768px){nav.active{max-height:340px !important}nav ul{gap:6px !important;padding:10px 0 !important}nav ul li a{display:block}}
+/* REFINED-UI-CSS-END */
 </style> <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N463J8GP"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script> <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9724513291347385"
-     crossorigin="anonymous"></script> </head><body><header><div class="container nav-container"><a href="/" class="logo">RTU<span>Online</span></a><div class="hamburger" id="hamburger" aria-label="Toggle navigation menu" role="button" tabindex="0"><span></span><span></span><span></span></div><nav id="nav-menu"><ul><li><a href="/">Home</a></li><li><a href="/papers/btech/">Papers</a></li><li><a href="/syllabus/btech/">Syllabus</a></li><li><a href="/result.html">Result</a></li><li><a href="/search.html">Search</a></li></ul></nav></div></header><nav class="breadcrumb-bar" aria-label="Breadcrumb"><div class="container"><ol class="breadcrumb-list"><li><a href="/">Home</a><span class="breadcrumb-sep">/</span></li><li><a href="/syllabus/btech/">B.Tech Syllabus</a><span class="breadcrumb-sep">/</span></li><li><a href="/syllabus/btech/pi/">PI</a><span class="breadcrumb-sep">/</span></li><li class="breadcrumb-current">3rd Semester</li></ol></div></nav><main>
+     crossorigin="anonymous"></script> </head><body><header><div class="container nav-container"><a href="/" class="logo">RTU<span>Online</span></a><button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation menu" aria-controls="nav-menu" aria-expanded="false"><span></span><span></span><span></span></button><nav id="nav-menu"><ul><li><a href="/">Home</a></li><li><a href="/papers/btech/">Papers</a></li><li><a href="/syllabus/btech/" class="nav-active">Syllabus</a></li><li><a href="/result.html">Result</a></li><li><a href="/search.html">Search</a></li></ul></nav></div></header><nav class="breadcrumb-bar" aria-label="Breadcrumb"><div class="container"><ol class="breadcrumb-list"><li><a href="/">Home</a><span class="breadcrumb-sep">/</span></li><li><a href="/syllabus/btech/">B.Tech Syllabus</a><span class="breadcrumb-sep">/</span></li><li><a href="/syllabus/btech/pi/">PI</a><span class="breadcrumb-sep">/</span></li><li class="breadcrumb-current">3rd Semester</li></ol></div></nav><main>
 <section class="hero"><div class="container"><h1>RTU B.Tech PI 3rd Semester Syllabus</h1><p>Rajasthan Technical University (RTU), Kota &mdash; Official Production &amp; Industrial Engineering (PI) Curriculum &amp; Examination Scheme</p></div></section>
 <section class="download-section"><a href="/syllabus/rtu-btech-pi-3-sem-syllabus.pdf" download="rtu-btech-pi-3-sem-syllabus.pdf" class="btn-download"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg> Download Syllabus PDF </a><a href="/syllabus/rtu-btech-pi-3-sem-syllabus.pdf" target="_blank" rel="noopener" class="btn-secondary">Open PDF in New Tab</a><a href="/papers/btech/pi/3-semester/" class="btn-secondary">View 3rd Semester PYQ Papers</a></section>
 <!-- ENRICHED-SYLLABUS-START -->
@@ -164,7 +207,7 @@
 </div>
 <div class="syllabus-card">
 <div class="syllabus-card-head">
-<h2>Production &amp;amp; Industrial Engineering (PI) &mdash; 3rd Semester Subjects &amp; Credit Scheme</h2>
+<h2>Production &amp; Industrial Engineering (PI) &mdash; 3rd Semester Subjects &amp; Credit Scheme</h2>
 <span class="session-badge">RTU CBCS Scheme</span>
 </div>
 <div class="syl-stats">
@@ -194,7 +237,7 @@
 <section class="info-section" aria-label="Syllabus Information"><div class="info-card"><div class="info-header"><h2>Syllabus Information</h2><span class="info-badge">B.Tech CBCS &bull; 3rd Semester</span></div><div class="meta-grid"><div class="meta-item"><div class="meta-label">University</div><div class="meta-value">Rajasthan Technical University, Kota</div></div><div class="meta-item"><div class="meta-label">Course &amp; Scheme</div><div class="meta-value">B.Tech (CBCS Scheme)</div></div><div class="meta-item"><div class="meta-label">Branch</div><div class="meta-value">Production &amp; Industrial Engineering (PI)</div></div><div class="meta-item"><div class="meta-label">Semester</div><div class="meta-value">3rd Semester</div></div><div class="meta-item"><div class="meta-label">Document Type</div><div class="meta-value">Official Syllabus &amp; Marking Scheme</div></div><div class="meta-item"><div class="meta-label">File Format &amp; Size</div><div class="meta-value">PDF Document &bull; 509.9 KB</div></div></div><div class="info-notes"><h3>Curriculum &amp; Examination Overview</h3><p>This official RTU syllabus PDF for <strong>Production &amp; Industrial Engineering (PI) (3rd Semester)</strong> outlines all core and elective theory subjects, lab practicals, Lecture-Tutorial-Practical (L-T-P) credit allocations, internal/external marks distribution, and reference textbooks prescribed across all RTU-affiliated colleges.</p></div><div class="related-links"><span class="related-label">Related Resources:</span><a href="/papers/btech/pi/3-semester/" class="related-pill">PI 3rd Semester PYQ Papers</a><a href="/syllabus/btech/pi/" class="related-pill">All PI Syllabus</a><a href="/sgpa-calculator.html" class="related-pill">SGPA Calculator</a><a href="/cgpa-calculator.html" class="related-pill">CGPA Calculator</a></div></div></section>
 <nav class="sem-nav-wrap" aria-label="Semester navigation">
 <div class="sem-nav">
-<a href="/syllabus/btech/pi/">&larr; All Production &amp;amp; Industrial Engineering (PI) Syllabus</a>
+<a href="/syllabus/btech/pi/">&larr; All Production &amp; Industrial Engineering (PI) Syllabus</a>
 <a href="/syllabus/btech/pi/4-semester.html">4th Semester Syllabus &rarr;</a>
 </div>
 </nav>
